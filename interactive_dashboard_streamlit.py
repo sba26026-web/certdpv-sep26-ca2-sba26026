@@ -1,10 +1,5 @@
 """
-Ireland vs Europe: energy import dependency
-Run:  streamlit run app.py     (keep the CSV in the same folder)
-
-Design follows Tufte: one accent colour for Ireland, grey for context, direct labels
-instead of legends, no gridline clutter, small multiples with shared axes, sparklines,
-dot plots instead of bars, honest axes with clipped outliers flagged in the text.
+Ireland vs Europe: energy import dependency    
 """
 
 import pandas as pd
